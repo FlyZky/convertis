@@ -12,3 +12,11 @@ Il te faut un Mac avec une puce Apple (M1 ou plus récent), macOS 26 minimum et 
 4. Suis les étapes de l'installateur.
 
 L'installateur ajoute aussi Blender, LibreOffice, Calibre et Inkscape. Si l'un d'eux est déjà dans ton dossier Applications, il est laissé tel quel.
+
+## Bon à savoir
+
+Télécharge seulement ce que tu as le droit de garder.
+
+## Licences
+
+L'installateur contient des logiciels libres, chacun sous sa propre licence : Blender, LibreOffice, Calibre, Inkscape, ffmpeg, yt-dlp, Deno, Python, ImageMagick, Ghostscript, FontForge, DjVuLibre, SoX, pstoedit, unar, lzip, lzop et JBIG-KIT. La liste des licences et des sites où trouver le code source s'affiche pendant l'installation.
